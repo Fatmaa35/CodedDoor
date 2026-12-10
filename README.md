@@ -4,7 +4,7 @@ AT89C51 mikrodenetleyicisi ile yapılmış, keypad'den girilen 4 haneli şifreyl
 
 ## Devre şeması
 
-![Proteus devre şeması](CodeDoor/img/devre.png)
+![Proteus devre şeması](img/devre.png)
 
 ## Senaryo
 
